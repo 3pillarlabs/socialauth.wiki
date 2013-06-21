@@ -12,11 +12,11 @@ Authenticating using the external oAuth providers requires that we register our 
     * Yahoo [(show screenshot)](http://code.google.com/p/socialauth/wiki/Yahoo) - https://developer.apps.yahoo.com/dashboard/createKey.html
     * Twitter  - http://twitter.com/apps
     * Facebook  - http://www.facebook.com/developers/apps.php
-    * Hotmail [(show screenshot)](http://code.google.com/p/socialauth/wiki/Hotmail) - http://msdn.microsoft.com/en-us/library/cc287659.aspx
-    * FourSquare - [(show screenshot)](http://code.google.com/p/socialauth/wiki/FourSquare) - https://foursquare.com/oauth/
+    * Hotmail [[(show screenshot) | Hotmail]] - http://msdn.microsoft.com/en-us/library/cc287659.aspx
+    * FourSquare - [[(show screenshot) | FourSquare]] - https://foursquare.com/oauth/
     * MySpace - [(show screenshot)](http://code.google.com/p/socialauth/wiki/MySpace) - http://developer.myspace.com/Apps.mvc
-    * Linkedin - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Linkedin) - https://www.linkedin.com/secure/developer
-    * Salesforce - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Salesforce)
+    * Linkedin - [[(show screenshot) | Linkedin]] - https://www.linkedin.com/secure/developer
+    * Salesforce - [[(show screenshot) | Salesforce]]
     * Yammer - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Yammer) - https://www.yammer.com/client_applications
     * Mendeley - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Mendeley) - http://dev.mendeley.com/applications/register/
 
