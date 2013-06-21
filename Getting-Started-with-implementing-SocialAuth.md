@@ -17,7 +17,7 @@ Authenticating using the external oAuth providers requires that we register our 
     * MySpace - [(show screenshot)](http://code.google.com/p/socialauth/wiki/MySpace) - http://developer.myspace.com/Apps.mvc
     * Linkedin - [[(show screenshot) | Linkedin]] - https://www.linkedin.com/secure/developer
     * Salesforce - [[(show screenshot) | Salesforce]]
-    * Yammer - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Yammer) - https://www.yammer.com/client_applications
+    * Yammer - [[(show screenshot) | Yammer]] - https://www.yammer.com/client_applications
     * Mendeley - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Mendeley) - http://dev.mendeley.com/applications/register/
 
  * You can now develop the application using keys and secrets obtained above and deploy the application on your public domain. However, most people need to [test the application on a local development machine](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) using the API keys and secrets obtained above.
