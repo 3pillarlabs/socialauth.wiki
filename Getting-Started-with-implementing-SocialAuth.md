@@ -8,17 +8,17 @@ Authenticating using the external oAuth providers requires that we register our 
 
   1. Public domain - You will need a public domain for testing. You should have a public domain because most of the providers require a public domain to be specified when you register an application with them.
   1. Get the API Keys: You can get the API keys from the following URLs. 
-    * Google [show screenshot](http://code.google.com/p/socialauth/wiki/Google) - http://code.google.com/apis/accounts/docs/RegistrationForWebAppsAuto.html 
-    * Yahoo [show screenshot](http://code.google.com/p/socialauth/wiki/Yahoo) - https://developer.apps.yahoo.com/dashboard/createKey.html
+    * Google [(show screenshot)](http://code.google.com/p/socialauth/wiki/Google) - http://code.google.com/apis/accounts/docs/RegistrationForWebAppsAuto.html 
+    * Yahoo [(show screenshot)](http://code.google.com/p/socialauth/wiki/Yahoo) - https://developer.apps.yahoo.com/dashboard/createKey.html
     * Twitter  - http://twitter.com/apps
     * Facebook  - http://www.facebook.com/developers/apps.php
-    * Hotmail [show screenshot](http://code.google.com/p/socialauth/wiki/Hotmail) - http://msdn.microsoft.com/en-us/library/cc287659.aspx
-    * FourSquare - [show screenshot](http://code.google.com/p/socialauth/wiki/FourSquare) - https://foursquare.com/oauth/
-    * MySpace - [show screenshot](http://code.google.com/p/socialauth/wiki/MySpace) - http://developer.myspace.com/Apps.mvc
-    * Linkedin - [show screenshot](http://code.google.com/p/socialauth/wiki/Linkedin) - https://www.linkedin.com/secure/developer
-    * Salesforce - [show screenshot](http://code.google.com/p/socialauth/wiki/Salesforce)
-    * Yammer - [show screenshot](http://code.google.com/p/socialauth/wiki/Yammer) - https://www.yammer.com/client_applications
-    * Mendeley - [show screenshot](http://code.google.com/p/socialauth/wiki/Mendeley) - http://dev.mendeley.com/applications/register/
+    * Hotmail [(show screenshot)](http://code.google.com/p/socialauth/wiki/Hotmail) - http://msdn.microsoft.com/en-us/library/cc287659.aspx
+    * FourSquare - [(show screenshot)](http://code.google.com/p/socialauth/wiki/FourSquare) - https://foursquare.com/oauth/
+    * MySpace - [(show screenshot)](http://code.google.com/p/socialauth/wiki/MySpace) - http://developer.myspace.com/Apps.mvc
+    * Linkedin - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Linkedin) - https://www.linkedin.com/secure/developer
+    * Salesforce - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Salesforce)
+    * Yammer - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Yammer) - https://www.yammer.com/client_applications
+    * Mendeley - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Mendeley) - http://dev.mendeley.com/applications/register/
 
  * You can now develop the application using keys and secrets obtained above and deploy the application on your public domain. However, most people need to [test the application on a local development machine](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) using the API keys and secrets obtained above.
  * We do not recommend it at all, but if you do not want to obtain your own keys and secrets while testing, you can use the keys and secrets that we obtained by registering "opensource.brickred.com" for our demo.  [Follow the same steps](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) as above but with domain as "opensource.brickred.com" and [[keys from our sample | Sampe Properties]].
@@ -26,9 +26,9 @@ Authenticating using the external oAuth providers requires that we register our 
 ###Step 2. Getting the library
 <br/>
 You can either download our SDK and use pre-built jars or use Maven to integrate socialauth in your project. You can download [socialauth-java-sdk-4.2.zip](http://socialauth.googlecode.com/files/socialauth-java-sdk-4.2.zip) and following are the files that you would need to incorporate in your project from "dist" and "dependencies" directory of SDK.:
-<table border=1 cellspacing=0 cellpadding=3>
+<table cellspacing=0 cellpadding=3>
   <tr>
-    <th>Application Type</th><th colspan=3>Jars Required</th>
+    <th>Application Type</th><th colspan='3'>Jars Required</th>
   </tr>
   <tr>
     <td>Generic / Struts Application</td><td>socialauth-4.2.jar</td><td>Files from dependencies folder</td><td></td>
