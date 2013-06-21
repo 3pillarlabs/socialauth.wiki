@@ -4,4 +4,4 @@ Open the URL:- https://ap1.salesforce.com/888?setupid=RemoteAccess&retURL=%2Fui%
 ###Step 1 
 ![Manage Domain](images/slaesforce-step1.jpg)
 ###Step 2
-![Register Domain](images/slaesforce-step2.jpg)
+![Register Domain](images/salesforce-step2.jpg)
