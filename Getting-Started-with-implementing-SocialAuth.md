@@ -8,7 +8,7 @@ Authenticating using the external oAuth providers requires that we register our 
 
   1. Public domain - You will need a public domain for testing. You should have a public domain because most of the providers require a public domain to be specified when you register an application with them.
   1. Get the API Keys: You can get the API keys from the following URLs. 
-    * Google [(show screenshot)](http://code.google.com/p/socialauth/wiki/Google) - http://code.google.com/apis/accounts/docs/RegistrationForWebAppsAuto.html 
+    * Google [[(show screenshot) | Google]] - http://code.google.com/apis/accounts/docs/RegistrationForWebAppsAuto.html 
     * Yahoo [(show screenshot)](http://code.google.com/p/socialauth/wiki/Yahoo) - https://developer.apps.yahoo.com/dashboard/createKey.html
     * Twitter  - http://twitter.com/apps
     * Facebook  - http://www.facebook.com/developers/apps.php
