@@ -4,7 +4,7 @@ The consumer keys and secrets obtained from providers require a public domain UR
 <br/><br/>
 To do this:
 <br/><br/>
- 1. Get your consumer keys and secrets by registering with providers. Use your public domain URL while registering for example, http://example.com/myapp. For more info read [[ prerequisites on getting started | Getting Started]]
+ 1. Get your consumer keys and secrets by registering with providers. Use your public domain URL while registering for example, http://example.com/myapp. For more info read [[ prerequisites on getting started | Getting Started with implementing SocialAuth]]
  1. Open hosts file from "C:\WINDOWS\system32\drivers\etc" path. 
  1. Make entry in hosts file as below:- 
  ```
