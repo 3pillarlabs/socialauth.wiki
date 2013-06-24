@@ -1,4 +1,4 @@
-## Using SocialAuth with Spring MVC
+### Using SocialAuth with Spring MVC
  
 ### Prerequisites
 <br/>
