@@ -16,4 +16,4 @@ To do this:
  1. Run your server on port 80.
  1. Deploy your application and start your server. Now you can access your application by using "http://example.com/myapp". 
  
-**If you want to use our keys that were generated for "opensource.brickred.com", you can simply use the [[sample properies| Sample Propeties]] bundled with our demo and use "opensource.brickred.com" instead of your domain in the steps above.**
+**If you want to use our keys that were generated for "opensource.brickred.com", you can simply use the [[sample properies| Sample Properties]] bundled with our demo and use "opensource.brickred.com" instead of your domain in the steps above.**
