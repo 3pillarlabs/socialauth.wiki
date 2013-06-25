@@ -9,7 +9,7 @@ Authenticating using the external oAuth providers requires that we register our 
   1. Public domain - You will need a public domain for testing. You should have a public domain because most of the providers require a public domain to be specified when you register an application with them.
   1. Get the API Keys: You can get the API keys from the following URLs. 
     * Google [[(show screenshot) | Google]] - http://code.google.com/apis/accounts/docs/RegistrationForWebAppsAuto.html 
-    * Yahoo [(show screenshot)](http://code.google.com/p/socialauth/wiki/Yahoo) - https://developer.apps.yahoo.com/dashboard/createKey.html
+    * Yahoo [[(show screenshot)| Yahoo]] - https://developer.apps.yahoo.com/dashboard/createKey.html
     * Twitter  - http://twitter.com/apps
     * Facebook  - http://www.facebook.com/developers/apps.php
     * Hotmail [[(show screenshot) | Hotmail]] - http://msdn.microsoft.com/en-us/library/cc287659.aspx
@@ -18,10 +18,10 @@ Authenticating using the external oAuth providers requires that we register our 
     * Linkedin - [[(show screenshot) | Linkedin]] - https://www.linkedin.com/secure/developer
     * Salesforce - [[(show screenshot) | Salesforce]]
     * Yammer - [[(show screenshot) | Yammer]] - https://www.yammer.com/client_applications
-    * Mendeley - [(show screenshot)](http://code.google.com/p/socialauth/wiki/Mendeley) - http://dev.mendeley.com/applications/register/
+    * Mendeley - [[(show screenshot)| Mendeley]] - http://dev.mendeley.com/applications/register/
 
  * You can now develop the application using keys and secrets obtained above and deploy the application on your public domain. However, most people need to [test the application on a local development machine](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) using the API keys and secrets obtained above.
- * We do not recommend it at all, but if you do not want to obtain your own keys and secrets while testing, you can use the keys and secrets that we obtained by registering "opensource.brickred.com" for our demo.  [Follow the same steps](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) as above but with domain as "opensource.brickred.com" and [[keys from our sample | Sampe Properties]].
+ * We do not recommend it at all, but if you do not want to obtain your own keys and secrets while testing, you can use the keys and secrets that we obtained by registering "opensource.brickred.com" for our demo.  [Follow the same steps](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) as above but with domain as "opensource.brickred.com" and [[keys from our sample | Sample Properties]].
 
 ###Step 2. Getting the library
 <br/>
