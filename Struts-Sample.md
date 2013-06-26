@@ -964,7 +964,7 @@ Create error.jsp file in src\main\webapp\jsp directory.
 </html>
 ```
 
-##Step 12. Create action to Upload photo with status message.
+##Step 13. Create action to Upload photo with status message.
 As you can see in there is a form to upload image in the jsp file creates in Step 9. This form call this action to upload image, which upload photo on providers using SocialAuth library.
 ```
 package org.brickred.actions;
