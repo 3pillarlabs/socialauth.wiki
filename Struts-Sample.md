@@ -25,7 +25,7 @@ Authenticating using the external oAuth providers requires that we register our 
 ###Development
 With the prerequisites out of the way, we are ready to begin development. Since Eclipse is our choice of the development environment, we have shown examples using Eclipse.
 
-###Step 1. Create an interface for desired plugin
+###Step 1. Create eclipse maven project
 Create a maven web project in eclipse and provide groupId and artifactId. Lets say groupId is "org.brickred" and artifactId is "socialauth-struts-demo".
 It will create directory structure similar to as given below. Some folder like jsp, css, images you'll have to create manually.
 ![Directory Structure](images/struts_directory.jpg)
