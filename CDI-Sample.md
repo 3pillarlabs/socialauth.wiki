@@ -2,7 +2,6 @@
 This is the step by step guide to show how to develop a CDI application using socialauth library. If you want demo application of CDI, you can get it from SDK.
 
 ###Prerequisites
-### Step 1. Prerequisites
 <br/>
 Authenticating using the external oAuth providers requires that we regitser our application with the providers and obtain a key/secret from them that will be configured in our application. So following steps are needed to be set up before we can begin.
 
