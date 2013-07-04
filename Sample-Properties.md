@@ -71,7 +71,7 @@ login.salesforce.com.consumer_secret = 1993703471433041656
 #you can provide your custom provider here e.g 'myprovider' is your provider id 
 #and 'org.brickred.socialauth.provider.GoogleImpl' is your provider implementation. 
 #provider id should be prefixed here with 'socialauth.'
-socialauth.myprovider = org.brickred.socialauth.provider.GoogleImpl
+#socialauth.myprovider = org.brickred.socialauth.provider.GoogleImpl
 
 #If you want to set proxy for internal http calls, so you can set in following way
 #proxy.host=YOUR HOST NAME(e.g. 127.0.0.1)
