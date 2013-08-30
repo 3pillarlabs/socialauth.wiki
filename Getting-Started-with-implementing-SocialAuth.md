@@ -1,7 +1,3 @@
-Getting Started with implementing SocialAuth
-=============================================
-
-
 ### Step 1. Prerequisites
 <br/>
 Authenticating using the external oAuth providers requires that we register our application with the providers and obtain a key/secret from them that will be configured in our application. So following steps are needed to be set up before we can begin.
