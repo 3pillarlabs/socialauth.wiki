@@ -1,7 +1,3 @@
-Getting Started with implementing SocialAuth
-=============================================
-
-
 ### Step 1. Prerequisites
 <br/>
 Authenticating using the external oAuth providers requires that we register our application with the providers and obtain a key/secret from them that will be configured in our application. So following steps are needed to be set up before we can begin.
@@ -19,6 +15,7 @@ Authenticating using the external oAuth providers requires that we register our 
     * Salesforce - [[(show screenshot) | Salesforce]]
     * Yammer - [[(show screenshot) | Yammer]] - https://www.yammer.com/client_applications
     * Mendeley - [[(show screenshot)| Mendeley]] - http://dev.mendeley.com/applications/register/
+    * Flickr - http://www.flickr.com/services/apps
 
  * You can now develop the application using keys and secrets obtained above and deploy the application on your public domain. However, most people need to [test the application on a local development machine](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) using the API keys and secrets obtained above.
  * We do not recommend it at all, but if you do not want to obtain your own keys and secrets while testing, you can use the keys and secrets that we obtained by registering "opensource.brickred.com" for our demo.  [Follow the same steps](http://code.google.com/p/socialauth/wiki/HowToRunApplicationWithLocalhostOnWindows) as above but with domain as "opensource.brickred.com" and [[keys from our sample | Sample Properties]].

@@ -28,6 +28,7 @@ With the prerequisites out of the way, we are ready to begin development. Since 
 ###Step 1. Create eclipse maven project
 Create a maven web project in eclipse and provide groupId and artifactId. Lets say groupId is "org.brickred" and artifactId is "socialauth-cdi-demo".<br/>
 Directory structure will be as given below:-<br/>
+![Directory](images/cdi_directory.jpg)<br/>
 
 ###Step 2. Add following dependency in pom.xml file.
 ```
@@ -913,6 +914,6 @@ Error page displays in case of abnormal behaviour of application.
 ###Step 15. Building & deploying the war file
 Run maven build and deploy the generted war in your application server.<br/>
 Homw page will look like as given below. You will have to copy CSS and images from example in your project.
-
+![home Page](images/cdi_index.jpg)<br/>
 
 
