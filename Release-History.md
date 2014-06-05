@@ -1,3 +1,30 @@
+### Whats new in Version 4.6?
+
+1. LinkedIn OAuth2 Provider
+1. Updated Mendeley API
+1. Resolved Yammer Issue
+
+### Whats new in Version 4.5?
+
+1. Updated Yahoo API
+1. Updated Foursquare API
+1. Serialized SocialAuthTemplate object in socialauth-spring.
+
+### Whats new in Version 4.4?
+
+1. Updated Twitter API
+1. Changes in command line utility to generate access token
+1. Added !Nimble Provider
+
+### Whats new in Version 4.3?
+
+1. Added !GitHub Provider
+1. Added Flickr Provider
+1. Added !GooglePlus Feed Plugin
+1. Added !GooglePlus Album Plugin
+1. Added Facebook wall demo
+1. Jackson support in Command line utility to generate and save access token
+
 ### Whats new in Version 4.2 ?
 
 1. Refresh token functionality for Facebook
