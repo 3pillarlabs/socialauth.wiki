@@ -16,6 +16,7 @@ www.google.com.consumer_secret = YC06FqhmCLWvtBg/O4W/aJfj
 #www.google.com.authentication_url
 #www.google.com.access_token_url
 
+#New registration on google will always provide OAuth2 keys which is supported by GooglePlus provider
 #google plus
 googleapis.com.consumer_key = XXXXXXX
 googleapis.com.consumer_secret = XXXXXXXX
@@ -39,10 +40,7 @@ graph.facebook.com.consumer_secret = 64c94bd02180b0ade85889b44b2ba7c4
 consent.live.com.consumer_key = 000000004403D60E
 consent.live.com.consumer_secret = cYqlii67pTvgPD4pdB7NUVC7L4MIHCcs
 
-#AOL
-api.screenname.aol.com.consumer_key = ab1QxoYXlT-x-ARL
-api.screenname.aol.com.consumer_secret = 000
-
+#Same keys will work for Linkedin OAuth2 provider
 #LinkedIn
 api.linkedin.com.consumer_key = 9-mmqg28fpMocVuAg87exH-RXKs70yms52GSFIqkZN25S3m96kdPGBbuSxdSBIyL
 api.linkedin.com.consumer_secret = e6NBqhDYE1fX17RwYGW5vMp25Cvh7Sbw9t-zMYTIW_T5LytY5OwJ12snh_YftgE4
@@ -59,13 +57,26 @@ foursquare.com.consumer_secret = 4IILLDFDVPP2LC554S4KXKETQNTDKPDSEVCKVHA2QEHKYBE
 www.yammer.com.consumer_key=5zyIkp12TrkulSRbSegQ
 www.yammer.com.consumer_secret=zUcCB9kqWhI1IiTAJbl9QdG2AWcUJMDWp3Qyv5VJJw
 
+#Please use your own keys for mendeley
 #Mendeley
-api.mendeley.com.consumer_key=f31077a7576d5e02537e232eb649403c04fce1dd0
-api.mendeley.com.consumer_secret=1810bc92d4625f673e4ff35cb248aab3
+#api.mendeley.com.consumer_key=
+#api.mendeley.com.consumer_secret=
 
 #Salesforce
 login.salesforce.com.consumer_key = 3MVG9Y6d_Btp4xp4yFMR0tPSndkAVu4OBejuYcL2iGFC68tA49PknWKX20XdPl5s1iwWldyuAbSINWHbB2Jcu
 login.salesforce.com.consumer_secret = 1993703471433041656
+
+#Instagram
+api.instagram.com.consumer_key=f1e23002a9da49f696d439368624c9fc
+api.instagram.com.consumer_secret=f274614621f64d498cb3458b3736827a
+
+#Flickr
+www.flickr.com.consumer_key=942a1a394b866a30dc9b4ad8db5cb8f8
+www.flickr.com.consumer_secret=f90c5bee8a8de964
+
+#GITHub
+api.github.com.consumer_key=4ffc69764a59dd3ce347
+api.github.com.consumer_secret=dc62937c1d7bb9ce30cb654a26d4a575858f5e1f
 
 #Implementations
 #you can provide your custom provider here e.g 'myprovider' is your provider id 
