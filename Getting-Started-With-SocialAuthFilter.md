@@ -60,10 +60,14 @@ socialauth-filter.jar contains a filter class and set of helper classes which ar
 ```
 1. socialauth_filter.properties: This file consists of properties which are used to configure socialauth-filter api. Please note that this file should be included in your class path.
 ```
-oauth_consumers = oauth_consumer.properties #file contains keys
-filter.url = /SAF #filter url-mapping
-error.page.url = /jsp/error.jsp #error page
-webapp.success.action = /socialAuthSuccessAction.do #callback URL on successful authentication
+#file contains keys
+oauth_consumers = oauth_consumer.properties
+#filter url-mapping
+filter.url = /SAF
+#error page
+error.page.url = /jsp/error.jsp
+#callback URL on successful authentication
+webapp.success.action = /socialAuthSuccessAction.do
 ```
 1. Create a property file like the sample [[oauth_consumer.properties | Sample Properties]] using the consumer key and secrets obtained above. This file should be included in your classpath.
 1. Forward your auth provider requests to filter as shown in below example code.
