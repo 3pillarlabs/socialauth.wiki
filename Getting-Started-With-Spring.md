@@ -55,8 +55,8 @@ Socialauth-spring.jar contains two classes which support Spring application. Soc
             http://www.springframework.org/schema/context/spring-context-3.0.xsd">
         
     <util:properties id="socialAuthProperties">
-        <prop key="www.google.com.consumer_key">opensource.brickred.com</prop>
-        <prop key="www.google.com.consumer_secret">YC06FqhmCLWvtBg/O4W/aJfj</prop>
+        <prop key="googleapis.com.consumer_key">opensource.brickred.com</prop>
+        <prop key="googleapis.com.consumer_secret">YC06FqhmCLWvtBg/O4W/aJfj</prop>
         <prop key="api.login.yahoo.com.consumer_key">dj0yJmk9VTdaSUVTU3RrWlRzJmQ9WVdrOWNtSjZNMFpITm1VbW
           NHbzlNQS0tJnM9Y29uc3VtZXJzZWNyZXQmeD1iMA--</prop>
         <prop key="api.login.yahoo.com.consumer_secret">1db3d0b897dac60e151aa9e2499fcb2a6b474546</prop>
@@ -121,7 +121,7 @@ scope="session">
     <param-value>/WEB-INF/root-context.xml</param-value>
 </init-param>
 ```
-1. In your login page, you can ask the controller to initiate connection by having the user click on a URL of the form: "/socialauth{pattern}?id={providerId}" where pattern depends on your configuration, for example ".do" and the providerId may be one of facebook, foursquare, google, hotmail, linkedin, myspace, openid, twitter OR yahoo. 
+1. In your login page, you can ask the controller to initiate connection by having the user click on a URL of the form: "/socialauth{pattern}?id={providerId}" where pattern depends on your configuration, for example ".do" and the providerId may be one of facebook, foursquare, googleplus, hotmail, linkedin, myspace, openid, twitter OR yahoo. 
 1. On Success page you can get the provider object by using 
 ```
 SocialAuthManager manager = socialAuthTemplate.getSocialAuthManager();
